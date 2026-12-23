@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Hazel @zhy682 — Selected Software Works">
+  <defs>
+    <clipPath id="frameClip">
+      <rect x="0.5" y="0.5" width="1199" height="309"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Warm oat editorial stock -->
+    <rect width="1200" height="310" fill="#F5F0E6"/>
+
+    <!-- Whisper-thin ink-blue editorial printing metric guides -->
+    <line x1="0" y1="68" x2="1200" y2="68" stroke="#3157C8" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="0" y1="164" x2="740" y2="164" stroke="#3157C8" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="780" y1="0" x2="780" y2="310" stroke="#D3CBBF" stroke-width="1"/>
+
+    <!-- Top hairline metadata -->
+    <text x="56" y="44" fill="#6E675F" font-family="'Segoe UI', -apple-system, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">Hazel  /  @zhy682</text>
+    <text x="740" y="44" text-anchor="end" fill="#3157C8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">Selected Works · 2026</text>
+    <text x="1144" y="44" text-anchor="end" fill="#6E675F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">zhy682.github.io</text>
+
+    <!-- Editorial Serif Display -->
+    <text x="56" y="148" fill="#1C1915" font-family="Georgia, 'Noto Serif SC', 'Songti SC', 'STSong', serif" font-size="64" font-weight="400" letter-spacing="-1">Hazel</text>
+    <text x="242" y="148" fill="#6E675F" font-family="Georgia, 'Noto Serif SC', 'Songti SC', 'STSong', serif" font-size="22" font-weight="400">安静、长久的软件作品</text>
+
+    <!-- Poetic bilingual caption -->
+    <text x="56" y="210" fill="#2E2A25" font-family="'Segoe UI', -apple-system, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400">Quiet software, crafted to last — offline vision, tactile mobile apps, and local-first tools.</text>
+    <text x="56" y="240" fill="#6E675F" font-family="'Segoe UI', -apple-system, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">独立设计与构建离线视觉工具、跨平台移动手记与本地优先全栈产品。</text>
+
+    <!-- Right-side editorial table of contents -->
+    <text x="816" y="102" fill="#6E675F" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="500">Index / 作品目录</text>
+    <line x1="816" y1="114" x2="1144" y2="114" stroke="#B7AEA2" stroke-width="1"/>
+
+    <text x="816" y="144" fill="#1C1915" font-family="Georgia, serif" font-size="15">01  Bloomora · LeafAI</text>
+    <text x="1144" y="144" text-anchor="end" fill="#3157C8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">shipped</text>
+    <line x1="816" y1="158" x2="1144" y2="158" stroke="#DFD7CB" stroke-width="1"/>
+
+    <text x="816" y="188" fill="#1C1915" font-family="Georgia, serif" font-size="15">02  Hynote · FridgeLoop</text>
+    <text x="1144" y="188" text-anchor="end" fill="#3157C8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">live</text>
+    <line x1="816" y1="202" x2="1144" y2="202" stroke="#DFD7CB" stroke-width="1"/>
+
+    <text x="816" y="232" fill="#4E4840" font-family="Georgia, 'Noto Serif SC', serif" font-size="15">03  SwimAI Pro · MuseAI 智览</text>
+    <text x="1144" y="232" text-anchor="end" fill="#6E675F" font-family="ui-monospace, Consolas, monospace" font-size="11.5">studio</text>
+    <line x1="816" y1="246" x2="1144" y2="246" stroke="#DFD7CB" stroke-width="1"/>
+
+    <!-- Bottom editorial double rule -->
+    <line x1="56" y1="274" x2="740" y2="274" stroke="#1C1915" stroke-width="1.5"/>
+    <line x1="56" y1="278" x2="740" y2="278" stroke="#1C1915" stroke-width="0.75"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="309" fill="none" stroke="#D3CBBF" stroke-width="1"/>
+</svg>
