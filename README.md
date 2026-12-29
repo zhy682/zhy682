@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://zhy682.github.io">
-    <img src="https://img.shields.io/badge/Monograph-zhy682.github.io-1C1915?style=for-the-badge" alt="Interactive Monograph" />
+    <img src="https://img.shields.io/badge/Portfolio-zhy682.github.io-E37991?style=for-the-badge" alt="Interactive Portfolio" />
+  </a>
+  &nbsp;
+  <a href="mailto:hanyingzhang124@gmail.com">
+    <img src="https://img.shields.io/badge/Email-hanyingzhang124@gmail.com-1C1915?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hazel" />
   </a>
   &nbsp;
   <a href="https://fridgeloop-rescue-1lazjd98jnj.qoder.zone">
-    <img src="https://img.shields.io/badge/Live_App-FridgeLoop_Rescue-3157C8?style=for-the-badge" alt="FridgeLoop Rescue Live App" />
-  </a>
-  &nbsp;
-  <a href="#selected-works--精选作品">
-    <img src="https://img.shields.io/badge/Archive-6_Works-5A534A?style=for-the-badge" alt="Selected Works" />
+    <img src="https://img.shields.io/badge/Live_App-FridgeLoop_Rescue-5D863F?style=for-the-badge" alt="FridgeLoop Rescue Live App" />
   </a>
 </p>
 
@@ -32,8 +32,9 @@ I'm **Hazel** (`@zhy682`). I design and build quiet, durable software across **o
 
 你好，我是 **Hazel**（`@zhy682`）。我喜欢把日常里的真实问题做成克制、可靠、耐用的数字作品——涵盖 **离线计算机视觉**、**跨平台原生移动应用** 与 **本地优先全栈产品**。
 
-- **Interactive Monograph / 交互式画册与选片台**：**[zhy682.github.io](https://zhy682.github.io)**（留白杂志排版，支持中文 / EN 切换与多画面检视）
-- **Archive / 作品概览**：4 shipped works that keep evolving + 2 in-progress full-stack systems (source trees archived privately on GitHub; walkthroughs welcome)
+- **Interactive Portfolio / 手绘互动作品集**：**[zhy682.github.io](https://zhy682.github.io)**（原创手绘动效、可点草坪小物、复古八音盒电台、软木板拍立得与中文 / EN 切换）
+- **Contact / 联系邮箱**：[hanyingzhang124@gmail.com](mailto:hanyingzhang124@gmail.com)
+- **Archive / 作品概览**：5 shipped works (including newly upgraded MuseAI v1.1) + 1 growing full-stack sports AI system (source trees archived privately on GitHub; walkthroughs welcome)
 
 ---
 
@@ -113,16 +114,16 @@ I'm **Hazel** (`@zhy682`). I design and build quiet, durable software across **o
       <sub><code>Python</code> <code>FastAPI</code> <code>WebSocket</code> <code>ONNX Runtime</code> <code>OpenCV</code> <code>NetworkX</code> <code>PyMuPDF</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://zhy682.github.io#lab-museai">
+      <a href="https://zhy682.github.io#chapter-projects">
         <img src="./assets/previews/museai.png" alt="MuseAI Native Android & Full-Stack Smart Museum Guide" width="100%" />
       </a>
       <br /><br />
-      <strong>06 · MuseAI 智览</strong> &nbsp;<code>v1.0</code> &nbsp;<code>Studio</code><br />
-      <sub>多模态 AI 与 NFC 校园展馆智能导览系统 · Native Android + RAG Full-Stack</sub>
+      <strong>06 · MuseAI 智览</strong> &nbsp;<code>v1.1</code> &nbsp;<code>Updated</code><br />
+      <sub>非遗器物专题展 · 原生 NFC + 可追溯 RAG + 云端部署</sub>
       <p>
-        Zero-WebView <b>Kotlin Material 3 Android</b> app (Room offline cache, NFC NDEF, CameraX, TTS) paired with a <b>FastAPI + SQLite WAL</b> evidence-grounded <code>jieba</code>/TF-IDF RAG backend and a <b>Vue 3</b> museum console.
+        Zero-WebView <b>Kotlin Material 3 Android</b> guide upgraded to the <b>Intangible Heritage Exhibition</b> (4 zones / 10 exhibits, light/dark themes, 200% font scale, commemorative passport &amp; <b>WorkManager</b> offline auto-sync), paired with a <b>FastAPI + SQLite WAL</b> grounded RAG backend (<b>Zhipu BigModel + local jieba/TF-IDF</b>, 10/10 E2E tests), <b>Vue 3</b> admin console, and single-port cloud deploy.
       </p>
-      <sub><code>Kotlin</code> <code>Android NFC</code> <code>Material 3</code> <code>FastAPI</code> <code>SQLite WAL</code> <code>Vue 3</code> <code>RAG</code></sub>
+      <sub><code>Kotlin</code> <code>Material 3</code> <code>WorkManager</code> <code>Android NFC</code> <code>FastAPI</code> <code>SQLite WAL</code> <code>Vue 3</code> <code>RAG</code></sub>
     </td>
   </tr>
 </table>
@@ -142,8 +143,9 @@ I'm **Hazel** (`@zhy682`). I design and build quiet, durable software across **o
 
 <p align="center">
   <sub>
-    Curated by <b>Hazel</b> (<a href="https://github.com/zhy682">@zhy682</a>) &nbsp;·&nbsp;
-    <a href="https://zhy682.github.io">Interactive Monograph</a> &nbsp;·&nbsp;
+    Made by <b>Hazel</b> (<a href="https://github.com/zhy682">@zhy682</a>) &nbsp;·&nbsp;
+    <a href="mailto:hanyingzhang124@gmail.com">hanyingzhang124@gmail.com</a> &nbsp;·&nbsp;
+    <a href="https://zhy682.github.io">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://fridgeloop-rescue-1lazjd98jnj.qoder.zone">FridgeLoop Rescue</a>
   </sub>
 </p>
