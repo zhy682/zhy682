@@ -85,12 +85,12 @@ I'm **Hazel** (`@zhy682`). I design and build quiet, durable software across **o
         <img src="./assets/previews/fridgeloop.png" alt="FridgeLoop Rescue AI Web Application" width="100%" />
       </a>
       <br /><br />
-      <strong>04 · FridgeLoop Rescue</strong> &nbsp;<code>Live</code> &nbsp;<code>Evolving</code> — <a href="https://fridgeloop-rescue-1lazjd98jnj.qoder.zone">Open App</a><br />
-      <sub>冰箱拯救计划 · Vision-to-Kitchen AI Web App</sub>
+      <strong>04 · FridgeLoop Rescue</strong> &nbsp;<code>Live</code> &nbsp;<code>Updated</code> — <a href="https://fridgeloop-rescue-1lazjd98jnj.qoder.zone">Open App</a><br />
+      <sub>冰箱拯救计划 · Live Camera Capture + Multi-Provider Edge AI Web App</sub>
       <p>
-        Closes the kitchen loop from photo ingredient recognition and user-verified stock to meal planning and <b>atomic IndexedDB cooking deduction</b>, backed by a shared JSON Schema contract, <b>13 explicit non-AI rule templates</b>, and <b>400+ automated assertions</b>.
+        Redesigned in midnight navy and coral paper with live browser <b>CameraCapture</b>, custom ingredient icons, and cooking <b>Rescue Receipts</b>. Connects verified stock to <b>atomic IndexedDB deduction</b> via <b>Cloudflare Workers AI / Qwen2.5-VL</b> &amp; Deno Edge, backed by a shared JSON Schema contract, <b>13 explicit non-AI rule templates</b>, and <b>400+ automated assertions</b>.
       </p>
-      <sub><code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Vite 8</code> <code>Deno Edge</code> <code>IndexedDB</code></sub>
+      <sub><code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Cloudflare Workers</code> <code>Qwen VL</code> <code>Deno Edge</code> <code>IndexedDB</code></sub>
     </td>
   </tr>
 </table>
